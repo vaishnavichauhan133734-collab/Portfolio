@@ -5,7 +5,7 @@ const PROFILE_CONFIG = {
   email: "", // e.g. "vaishnavi.chauhan@gmail.com"
   phone: "+91-8459620148",
   github: "https://github.com/vaishnavichauhan133734-collab",
-  linkedin: "https://www.linkedin.com/in/vaishnavi-chauhan-16a717384/",
+  linkedin: "https://www.linkedin.com/in/vaishnavi-chauhan-16a717384",
 };
 
 const PROJECT_DETAILS = {
