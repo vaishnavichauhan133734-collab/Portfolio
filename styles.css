@@ -725,6 +725,52 @@ html[data-theme="dark"] .gradient-text {
   font-weight: 700;
 }
 
+.skill-card-wide {
+  grid-column: 1 / -1;
+}
+
+.skill-title-group {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+.level-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.18rem 0.6rem;
+  border-radius: 999px;
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.03em;
+  background: var(--accent-soft);
+  color: var(--accent-text);
+  border: 1px solid rgba(99, 102, 241, 0.22);
+}
+
+.skill-card-note {
+  margin: -0.35rem 0 0.95rem;
+  font-size: 0.87rem;
+  color: var(--text-secondary);
+}
+
+.project-more-card {
+  border-style: dashed;
+  border-color: var(--border-strong);
+  background: var(--bg-muted);
+  box-shadow: none;
+}
+
+.project-more-card:hover {
+  border-color: var(--accent);
+}
+
+.project-more-body {
+  justify-content: center;
+}
+
 .skill-count {
   font-family: var(--font-mono);
   font-size: 0.75rem;

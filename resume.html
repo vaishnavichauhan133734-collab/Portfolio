@@ -4,6 +4,11 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Vaishnavi Chauhan — Resume</title>
+  <link
+    rel="icon"
+    type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%234f46e5'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='sans-serif' font-weight='800' font-size='28' fill='white'%3EVC%3C/text%3E%3C/svg%3E"
+  />
   <style>
     :root {
       --ink: #0f172a;
@@ -61,19 +66,19 @@
     .sheet {
       max-width: 816px;
       margin: 0 auto;
-      padding: 0.6in 0.62in;
+      padding: 0.45in 0.52in;
       background: #ffffff;
       box-shadow: 0 12px 32px rgba(15, 23, 42, 0.1);
     }
 
     header {
       text-align: center;
-      margin-bottom: 1.1rem;
+      margin-bottom: 0.75rem;
     }
 
     h1 {
-      margin: 0 0 0.25rem;
-      font-size: 2rem;
+      margin: 0 0 0.2rem;
+      font-size: 1.85rem;
       letter-spacing: -0.01em;
     }
 
@@ -92,17 +97,17 @@
     }
 
     h2 {
-      margin: 1rem 0 0.4rem;
-      padding-bottom: 0.2rem;
-      font-size: 1.02rem;
+      margin: 0.78rem 0 0.3rem;
+      padding-bottom: 0.16rem;
+      font-size: 0.96rem;
       text-transform: uppercase;
       letter-spacing: 0.06em;
       border-bottom: 1.25px solid var(--ink);
     }
 
     p {
-      margin: 0.3rem 0;
-      font-size: 0.92rem;
+      margin: 0.22rem 0;
+      font-size: 0.87rem;
     }
 
     .row {
@@ -110,17 +115,17 @@
       justify-content: space-between;
       align-items: baseline;
       gap: 1rem;
-      font-size: 0.94rem;
+      font-size: 0.9rem;
     }
 
     .sub-row {
-      font-size: 0.89rem;
+      font-size: 0.84rem;
       color: var(--muted);
       font-style: italic;
     }
 
     .project {
-      margin-top: 0.65rem;
+      margin-top: 0.48rem;
     }
 
     .project-links {
@@ -204,16 +209,17 @@
       <div class="sub-row">Marwadi University, Rajkot, Gujarat, India</div>
       <p style="font-size: 0.87rem; color: #334155;">
         Relevant Coursework: Data Structures &amp; Algorithms, Object-Oriented Programming, DBMS &amp; SQL,
-        Web Technologies, .NET Technologies
+        Web Technologies, .NET Technologies, Data Warehousing &amp; Mining (Basics)
       </p>
     </section>
 
     <section class="skills">
       <h2>Technical Skills</h2>
-      <p><strong>Languages:</strong> Java, JavaScript, Python, C, C++, C#, SQL</p>
+      <p><strong>Languages:</strong> Java, JavaScript, TypeScript, Python, C, C++, C#, SQL</p>
       <p><strong>Frontend:</strong> React, Vite, Tailwind CSS, Bootstrap, HTML5, CSS3, Zustand, Framer Motion</p>
       <p><strong>Backend:</strong> Node.js, Express.js, Java Web (MVC / DAO), REST APIs, JWT Auth, ASP.NET Web Forms</p>
-      <p><strong>Databases &amp; Tools:</strong> MongoDB (Mongoose), MySQL, SQL Server (T-SQL), Git &amp; GitHub, Vercel, Cloudinary, Jupyter Notebook</p>
+      <p><strong>Databases &amp; Tools:</strong> MongoDB (Mongoose), MySQL, SQL Server (T-SQL), SQLite, Git &amp; GitHub, Vercel, Cloudinary</p>
+      <p><strong>Foundational / Exploring:</strong> Data Analysis (basics), Data Warehousing &amp; Mining (basics), Weka (basics), Google Colab, Jupyter Notebook</p>
       <p><strong>Soft Skills:</strong> Problem Solving, Team Collaboration, Communication, Time Management, Adaptability, Attention to Detail</p>
     </section>
 
@@ -252,14 +258,40 @@
 
       <div class="project">
         <div class="row">
-          <strong>AI Disease Prediction System</strong>
+          <strong>AegisAI — Recruitment Integrity Shield</strong>
+          <span class="project-links">
+            <a href="https://github.com/vaishnavichauhan133734-collab/Aegis-AI" target="_blank" rel="noopener noreferrer">GitHub</a>
+          </span>
+        </div>
+        <div class="sub-row">TypeScript, React, Vite, Tailwind CSS, Recharts, Node.js, Express, Gemini API, SQLite</div>
+        <ul>
+          <li>Built an AI-assisted ATS integrity prototype cross-referencing resumes, GitHub activity, and coding tests into an explainable trust score.</li>
+        </ul>
+      </div>
+
+      <div class="project">
+        <div class="row">
+          <strong>SinusCare — Explainable AI Sinus Disease Detection</strong>
+          <span class="project-links">
+            <a href="https://github.com/vaishnavichauhan133734-collab/Sinus-Care" target="_blank" rel="noopener noreferrer">GitHub</a>
+          </span>
+        </div>
+        <div class="sub-row">Python, Transfer Learning (ResNet50, EfficientNet-B0), Classical ML, Grad-CAM, LIME, SHAP</div>
+        <ul>
+          <li>Developed a research prototype and 20-paper synthesis classifying 137 sinus CT images with explainability and leakage-safe splits.</li>
+        </ul>
+      </div>
+
+      <div class="project">
+        <div class="row">
+          <strong>SPARKERS — AI Disease Prediction System</strong>
           <span class="project-links">
             <a href="https://github.com/vaishnavichauhan133734-collab/SPARKERS-AI-PROJECT" target="_blank" rel="noopener noreferrer">GitHub</a>
           </span>
         </div>
-        <div class="sub-row">Python, Jupyter Notebook</div>
+        <div class="sub-row">Python, Jupyter Notebook, Google Colab</div>
         <ul>
-          <li>Developed a disease prediction notebook (<code>AI_Disease_Prediction_System.ipynb</code>) exploring an end-to-end prediction workflow.</li>
+          <li>Created an introductory disease prediction notebook (<code>AI_Disease_Prediction_System.ipynb</code>) practicing Python and data workflows.</li>
         </ul>
       </div>
 

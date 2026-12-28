@@ -54,16 +54,63 @@ const PROJECT_DETAILS = {
       { label: "View GitHub Repo", href: "https://github.com/vaishnavichauhan133734-collab/AJT-mini-project", primary: true },
     ],
   },
-  ai: {
-    eyebrow: "AI / ML Notebook · Nov 2026",
-    title: "AI Disease Prediction System (SPARKERS-AI-PROJECT)",
+  aegis: {
+    eyebrow: "Full Stack · AI Tool · Dec 2026",
+    title: "AegisAI — Recruitment Integrity Shield",
     summary:
-      "An academic Python & Jupyter Notebook project exploring disease prediction workflows inside AI_Disease_Prediction_System.ipynb.",
+      "An AI-assisted technical recruitment integrity and ATS prototype designed to cross-reference resumes, GitHub activity, and coding assessments into an explainable Candidate Trust Score.",
     highlights: [
-      "Packaged end-to-end exploratory code and prediction workflow inside a single reproducible Jupyter Notebook.",
-      "Published on GitHub for review and ongoing refinement — add a README documenting your dataset, chosen algorithm(s), and evaluation metrics for maximum recruiter impact.",
+      "Built with a React + Vite + Tailwind CSS + Recharts frontend (/src) and a Node.js + Express + TypeScript backend (/server, server.ts).",
+      "Configured with Google Gemini API integration (GEMINI_API_KEY), optional GitHub verification token, and JSON-backed / SQLite / PostgreSQL storage options.",
+      "Organized around four verification engines: Semantic Skill Verification, Portfolio Authenticity, Submission Behaviour, and Temporal Plausibility checks.",
     ],
-    stack: ["Python", "Jupyter Notebook", "Machine Learning"],
+    stack: [
+      "TypeScript",
+      "React",
+      "Vite",
+      "Tailwind CSS",
+      "Recharts",
+      "Node.js",
+      "Express.js",
+      "Gemini API",
+      "SQLite",
+    ],
+    links: [
+      { label: "View GitHub Repo", href: "https://github.com/vaishnavichauhan133734-collab/Aegis-AI", primary: true },
+    ],
+  },
+  sinuscare: {
+    eyebrow: "Python · Research Prototype · Dec 2026",
+    title: "SinusCare — Explainable AI Sinus Disease Detection",
+    summary:
+      "An academic Python machine learning / deep learning prototype and literature synthesis supporting an IEEE conference paper concept on personalized sinusitis risk assessment.",
+    highlights: [
+      "Synthesized a 20-paper literature review covering CRS clinical ML, AI reviews, active feature acquisition, and explainable AI (Research_content/ and summary notes).",
+      "Built a structured Python pipeline (sinus_xai_project/project/) classifying 137 paranasal-sinus CT images (37 Healthy, 100 Unhealthy) with group-aware leakage-safe splitting.",
+      "Explored transfer learning embeddings (ResNet50, EfficientNet-B0), classical ML classifiers (LR, RF, SVM, XGBoost, LightGBM), and Grad-CAM, LIME, and SHAP explainability.",
+    ],
+    stack: [
+      "Python",
+      "ResNet50 / EfficientNet-B0",
+      "Classical ML",
+      "XGBoost / LightGBM",
+      "Grad-CAM",
+      "LIME / SHAP",
+    ],
+    links: [
+      { label: "View GitHub Repo", href: "https://github.com/vaishnavichauhan133734-collab/Sinus-Care", primary: true },
+    ],
+  },
+  ai: {
+    eyebrow: "Python · Jupyter Notebook · Nov 2026",
+    title: "SPARKERS — AI Disease Prediction System",
+    summary:
+      "An introductory Python & Jupyter Notebook project exploring a basic disease prediction workflow inside AI_Disease_Prediction_System.ipynb.",
+    highlights: [
+      "Packaged end-to-end exploratory code and prediction workflow inside a single reproducible notebook suitable for Jupyter or Google Colab.",
+      "Built while learning Python fundamentals and introductory data analysis concepts.",
+    ],
+    stack: ["Python", "Jupyter Notebook", "Google Colab", "Data Analysis (Basics)"],
     links: [
       { label: "View GitHub Repo", href: "https://github.com/vaishnavichauhan133734-collab/SPARKERS-AI-PROJECT", primary: true },
     ],
@@ -201,7 +248,8 @@ document.addEventListener("DOMContentLoaded", () => {
         b.setAttribute("aria-selected", String(active));
       });
       projCards.forEach((card) => {
-        const match = filter === "all" || card.getAttribute("data-project-cat") === filter;
+        const cats = (card.getAttribute("data-project-cat") || "").split(/\s+/);
+        const match = filter === "all" || cats.includes(filter) || cats.includes("all");
         card.classList.toggle("is-hidden", !match);
       });
     });
