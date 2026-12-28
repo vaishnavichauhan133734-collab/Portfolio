@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vaishnavi Chauhan — Resume</title>
+  <style>
+    :root {
+      --ink: #0f172a;
+      --muted: #475569;
+      --rule: #cbd5e1;
+      --accent: #3730a3;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      padding: 2rem 1rem 3rem;
+      background: #f1f5f9;
+      color: var(--ink);
+      font-family: Georgia, "Times New Roman", serif;
+      line-height: 1.48;
+    }
+
+    .toolbar {
+      max-width: 816px;
+      margin: 0 auto 1rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1rem;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+
+    .toolbar a,
+    .toolbar button {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      padding: 0.5rem 0.95rem;
+      border-radius: 8px;
+      font-size: 0.88rem;
+      font-weight: 600;
+      text-decoration: none;
+      cursor: pointer;
+    }
+
+    .back-link {
+      background: #ffffff;
+      color: var(--ink);
+      border: 1px solid var(--rule);
+    }
+
+    .print-btn {
+      background: #4f46e5;
+      color: #ffffff;
+      border: 0;
+    }
+
+    .sheet {
+      max-width: 816px;
+      margin: 0 auto;
+      padding: 0.6in 0.62in;
+      background: #ffffff;
+      box-shadow: 0 12px 32px rgba(15, 23, 42, 0.1);
+    }
+
+    header {
+      text-align: center;
+      margin-bottom: 1.1rem;
+    }
+
+    h1 {
+      margin: 0 0 0.25rem;
+      font-size: 2rem;
+      letter-spacing: -0.01em;
+    }
+
+    .contact-line {
+      font-size: 0.88rem;
+      color: var(--muted);
+    }
+
+    .contact-line a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    .contact-line a:hover {
+      text-decoration: underline;
+    }
+
+    h2 {
+      margin: 1rem 0 0.4rem;
+      padding-bottom: 0.2rem;
+      font-size: 1.02rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      border-bottom: 1.25px solid var(--ink);
+    }
+
+    p {
+      margin: 0.3rem 0;
+      font-size: 0.92rem;
+    }
+
+    .row {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 1rem;
+      font-size: 0.94rem;
+    }
+
+    .sub-row {
+      font-size: 0.89rem;
+      color: var(--muted);
+      font-style: italic;
+    }
+
+    .project {
+      margin-top: 0.65rem;
+    }
+
+    .project-links {
+      font-size: 0.83rem;
+      font-style: normal;
+      white-space: nowrap;
+    }
+
+    .project-links a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    ul {
+      margin: 0.25rem 0 0;
+      padding-left: 1.2rem;
+      font-size: 0.9rem;
+    }
+
+    li {
+      margin-bottom: 0.18rem;
+    }
+
+    .skills p {
+      margin: 0.22rem 0;
+      font-size: 0.9rem;
+    }
+
+    @media print {
+      body {
+        padding: 0;
+        background: #ffffff;
+      }
+      .toolbar {
+        display: none;
+      }
+      .sheet {
+        max-width: none;
+        box-shadow: none;
+        padding: 0.45in 0.5in;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="toolbar">
+    <a href="index.html" class="back-link">← Back to Portfolio</a>
+    <button type="button" class="print-btn" onclick="window.print()">Print / Save as PDF</button>
+  </div>
+
+  <article class="sheet">
+    <header>
+      <h1>Vaishnavi Chauhan</h1>
+      <div class="contact-line">
+        Rajkot, Gujarat, India · +91-8459620148 ·
+        <!-- Replace with your email address before saving/printing PDF -->
+        <a href="https://www.linkedin.com/in/vaishnavi-chauhan-16a717384/" target="_blank" rel="noopener noreferrer">linkedin.com/in/vaishnavi-chauhan-16a717384</a>
+        ·
+        <a href="https://github.com/vaishnavichauhan133734-collab" target="_blank" rel="noopener noreferrer">github.com/vaishnavichauhan133734-collab</a>
+      </div>
+    </header>
+
+    <section>
+      <h2>Summary</h2>
+      <p>
+        B.Tech Computer Science &amp; Engineering undergraduate (Expected Graduation: 2028) focused on
+        Full Stack Web Development with hands-on experience building and deploying applications using
+        the MERN stack (React, Node.js, Express, MongoDB) and Java. Deployed a live e-commerce
+        platform (drape-one.vercel.app) alongside academic web and AI notebook projects. Seeking a
+        Software Development / Full Stack Internship to apply strong programming fundamentals and
+        contribute to real-world engineering teams.
+      </p>
+    </section>
+
+    <section>
+      <h2>Education</h2>
+      <div class="row">
+        <strong>Bachelor of Technology (B.Tech), Computer Science &amp; Engineering</strong>
+        <span>Expected Graduation: 2028</span>
+      </div>
+      <div class="sub-row">Marwadi University, Rajkot, Gujarat, India</div>
+      <p style="font-size: 0.87rem; color: #334155;">
+        Relevant Coursework: Data Structures &amp; Algorithms, Object-Oriented Programming, DBMS &amp; SQL,
+        Web Technologies, .NET Technologies
+      </p>
+    </section>
+
+    <section class="skills">
+      <h2>Technical Skills</h2>
+      <p><strong>Languages:</strong> Java, JavaScript, Python, C, C++, C#, SQL</p>
+      <p><strong>Frontend:</strong> React, Vite, Tailwind CSS, Bootstrap, HTML5, CSS3, Zustand, Framer Motion</p>
+      <p><strong>Backend:</strong> Node.js, Express.js, Java Web (MVC / DAO), REST APIs, JWT Auth, ASP.NET Web Forms</p>
+      <p><strong>Databases &amp; Tools:</strong> MongoDB (Mongoose), MySQL, SQL Server (T-SQL), Git &amp; GitHub, Vercel, Cloudinary, Jupyter Notebook</p>
+      <p><strong>Soft Skills:</strong> Problem Solving, Team Collaboration, Communication, Time Management, Adaptability, Attention to Detail</p>
+    </section>
+
+    <section>
+      <h2>Projects</h2>
+
+      <div class="project">
+        <div class="row">
+          <strong>DRAPE — Full-Stack Apparel E-Commerce Platform</strong>
+          <span class="project-links">
+            <a href="https://drape-one.vercel.app" target="_blank" rel="noopener noreferrer">Live</a> ·
+            <a href="https://github.com/vaishnavichauhan133734-collab/DRAPE" target="_blank" rel="noopener noreferrer">GitHub</a>
+          </span>
+        </div>
+        <div class="sub-row">React, Vite, Tailwind CSS, Zustand, Framer Motion, Node.js, Express, MongoDB, JWT, Cloudinary</div>
+        <ul>
+          <li>Built and deployed a full-stack MERN e-commerce platform catering to men's, women's, and kids' apparel and accessories.</li>
+          <li>Developed REST APIs with MongoDB (Mongoose) for authentication (JWT cookies), product catalogs, cart, wishlist, coupons, and orders.</li>
+          <li>Implemented persistent cart and wishlist state management using Zustand and a working Cash-on-Delivery checkout workflow.</li>
+        </ul>
+      </div>
+
+      <div class="project">
+        <div class="row">
+          <strong>Medicine Reminder Application</strong>
+          <span class="project-links">
+            <a href="https://github.com/vaishnavichauhan133734-collab/AJT-mini-project" target="_blank" rel="noopener noreferrer">GitHub</a>
+          </span>
+        </div>
+        <div class="sub-row">Java (MVC / DAO), Apache Ant, HTML, CSS, JavaScript</div>
+        <ul>
+          <li>Engineered a layered Java web application with separate controller, DAO, database, model, and utility packages.</li>
+          <li>Built user flows for registration, login, dashboard management, medication entry, and custom 404/500 error handling.</li>
+        </ul>
+      </div>
+
+      <div class="project">
+        <div class="row">
+          <strong>AI Disease Prediction System</strong>
+          <span class="project-links">
+            <a href="https://github.com/vaishnavichauhan133734-collab/SPARKERS-AI-PROJECT" target="_blank" rel="noopener noreferrer">GitHub</a>
+          </span>
+        </div>
+        <div class="sub-row">Python, Jupyter Notebook</div>
+        <ul>
+          <li>Developed a disease prediction notebook (<code>AI_Disease_Prediction_System.ipynb</code>) exploring an end-to-end prediction workflow.</li>
+        </ul>
+      </div>
+
+      <div class="project">
+        <div class="row">
+          <strong>Student Result Management System</strong>
+          <span class="project-links">
+            <a href="https://github.com/vaishnavichauhan133734-collab/Student-Result-Management-System1" target="_blank" rel="noopener noreferrer">GitHub</a>
+          </span>
+        </div>
+        <div class="sub-row">HTML5, CSS3, JavaScript</div>
+        <ul>
+          <li>Created a responsive multi-page web application with separate student and admin login pages, dashboard, and structured result presentation.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <h2>Languages Known</h2>
+      <p>English, Hindi, Marathi, Gujarati</p>
+    </section>
+  </article>
+</body>
+</html>
